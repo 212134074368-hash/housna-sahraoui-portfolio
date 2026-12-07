@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "personal": {
+    "name": "HOUSNA SAHRAOUI",
+    "title": "urbanisme",
+    "availability": "Available for freelance",
+    "showGithubStats": true,
+    "photoUrl": "",
+    "photoX": 50,
+    "photoY": 50,
+    "photoZoom": 1,
+    "bio": "I'm a third-year Computer Science student who enjoys building small tools that make everyday life a little easier. I'm looking for an internship where I can learn from a kind, curious team.",
+    "email": "212134074368@univ-constantine3.dz",
+    "location": "Alger.Constantine  ",
+    "linkedin": "https://www.linkedin.com/in/housna-bekha-393a93396/",
+    "github": "https://github.com/212134074368-hash",
+    "otherLinks": []
+  },
+  "education": [
+    {
+      "id": "education-d9fcaebd-fb78-4227-9d1b-b17b77924a40",
+      "institution": "University constantine3",
+      "degree": "programation numeric ",
+      "graduationYear": 2028,
+      "description": "Relevant modules: Data Structures, Web Development, Databases."
+    }
+  ],
+  "experience": [
+    {
+      "id": "experience-96b328ac-4fce-4a21-938b-bf21c424e96b",
+      "role": "Web Development Intern",
+      "organization": "Bright Labs",
+      "period": "Jun 2025 – Aug 2025",
+      "description": "Built reusable UI components in React and helped ship a customer dashboard used by 2,000+ people."
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-a31ec4c3-1d09-48fe-94fa-0c84dcd04529",
+      "name": "TypeScript",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "skill-418dab5d-3f43-4d27-b91d-b831d00d1c62",
+      "name": "React",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-bb379d95-04aa-4343-bf5d-0b8020654200",
+      "name": "Python",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-d5cfcfc0-dcfe-4983-8331-844780b033cb",
+      "name": "Git",
+      "proficiency": "Beginner"
+    }
+  ],
+  "projects": [],
+  "publications": [],
+  "certifications": [],
+  "awards": [],
+  "customSections": [],
+  "visibility": {
+    "hero": true,
+    "about": true,
+    "education": true,
+    "experience": true,
+    "skills": true,
+    "projects": true,
+    "publications": true,
+    "certifications": true,
+    "awards": true,
+    "custom": true,
+    "contact": true
+  },
+  "sectionOrder": [
+    "about",
+    "education",
+    "experience",
+    "skills",
+    "projects",
+    "publications",
+    "certifications",
+    "awards",
+    "custom",
+    "contact"
+  ],
+  "sectionTitles": {},
+  "theme": {
+    "template": "modern",
+    "primaryColor": "#c2410c",
+    "fontSet": "system",
+    "background": "glow",
+    "colorMode": "light",
+    "surfaceRadius": "rounded",
+    "density": "comfortable",
+    "showNav": true,
+    "heroStyle": "classic"
+  },
+  "updatedAt": "2026-12-07T09:17:46.165Z"
+}

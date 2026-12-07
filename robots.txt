@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://212134074368-hash.github.io/housna-sahraoui-portfolio/sitemap.xml
